@@ -73,7 +73,7 @@ En este artículo
 
 * [8. Privacidad](#8-privacy)
 
-* [9. Uso excesivo del ancho de banda](#9-excessive-bandwidth-use)
+* [9. Uso excesivo del ancho de banda](#9-excessive-service-use)
 
 * [10. Publicidad en GitHub](#10-advertising-on-github)
 
@@ -176,7 +176,7 @@ Está prohibido el uso indebido de información personal.
 
 Cualquier persona, entidad o servicio que recopile datos del servicio debe cumplir la [declaración de privacidad de GitHub](/es/site-policy/privacy-policies/github-general-privacy-statement), especialmente en lo que respecta a la recopilación de información personal. Si recopila cualquier información personal del servicio, acepta que solo utilizará dicha información para el propósito para el cual el usuario la autorizó. Usted se compromete a proteger de forma razonable toda información personal que haya recopilado en el servicio y a responder con prontitud a las reclamaciones, solicitudes de retirada y solicitudes de "no contactar" procedentes de nosotros o de otros usuarios.
 
-[9. Uso excesivo del ancho de banda](#9-excessive-bandwidth-use)
+[9. Uso excesivo del ancho de banda](#9-excessive-service-use)
 ----------
 
 Las limitaciones de ancho de banda del Servicio varían según las funciones que utilice. Si determinamos que su uso de ancho de banda es significativamente excesivo en relación con otros usuarios de características similares, nos reservamos el derecho de suspender su Cuenta, acelerar su alojamiento de archivos o limitar su actividad de otra manera hasta que pueda reducir su consumo de ancho de banda. También nos reservamos el derecho, después de proporcionar un aviso previo, de eliminar los repositorios que determinamos que ejercen una presión indebida sobre nuestra infraestructura. Para obtener orientación sobre el uso aceptable del almacenamiento de objetos en repositorios, vea [Acerca de los archivos grandes en GitHub](/es/repositories/working-with-files/managing-large-files/about-large-files-on-github). Para obtener más detalles sobre las limitaciones de ancho de banda de funciones específicas, consulte los [Términos adicionales de los productos de GitHub](/es/site-policy/github-terms/github-terms-for-additional-products-and-features).

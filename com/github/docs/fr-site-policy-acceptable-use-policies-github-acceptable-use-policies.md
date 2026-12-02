@@ -73,7 +73,7 @@ Dans cet article
 
 * [8. Confidentialité](#8-privacy)
 
-* [9. Utilisation excessive de Bandwidth](#9-excessive-bandwidth-use)
+* [9. Utilisation excessive de Bandwidth](#9-excessive-service-use)
 
 * [10. Publicité sur GitHub](#10-advertising-on-github)
 
@@ -176,7 +176,7 @@ L’utilisation abusive des informations personnelles est interdite.
 
 Toute personne, toute entité ou tout service recueillant des données à partir du Service doit se conformer à la [Déclaration de Confidentialité GitHub](/fr/site-policy/privacy-policies/github-general-privacy-statement), notamment en ce qui concerne la collecte de Données personnelles. Si vous recueillez des informations personnelles à partir du Service, vous acceptez de n’utiliser ces informations que dans le but pour lequel l’Utilisateur les a autorisées. Vous acceptez de sécuriser dans une limite raisonnable toutes les informations personnelles que vous avez recueillies sur le Service, et vous répondrez rapidement aux plaintes, aux demandes de suppression et aux demandes d’interdiction de contact de notre part ou de celle d’autres utilisateurs.
 
-[9. Utilisation excessive de Bandwidth](#9-excessive-bandwidth-use)
+[9. Utilisation excessive de Bandwidth](#9-excessive-service-use)
 ----------
 
 Les limites de bande passante du Service varient en fonction des fonctionnalités que vous utilisez. Si nous déterminons que votre utilisation de la bande passante est nettement excessive par rapport à d'autres utilisateurs de fonctionnalités similaires, nous nous réservons le droit de suspendre votre compte, de limiter votre hébergement de fichiers ou de limiter votre activité jusqu'à ce que vous puissiez réduire votre consommation de bande passante. Nous nous réservons également le droit, après avoir fourni un préavis, de supprimer les référentiels qui, selon nous, exercent une pression excessive sur notre infrastructure. Pour obtenir d'aide sur l'utilisation acceptable du stockage d'objets dans les référentiels, reportez-vous à « [À propos des fichiers volumineux sur GitHub](/fr/repositories/working-with-files/managing-large-files/about-large-files-on-github) ». Pour plus de détails sur les limitations de bande passante de certaines fonctionnalités, consultez les [Conditions de produit supplémentaire GitHub](/fr/site-policy/github-terms/github-terms-for-additional-products-and-features).

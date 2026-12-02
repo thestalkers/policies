@@ -73,7 +73,7 @@ In diesem Artikel
 
 * [8. Datenschutz](#8-privacy)
 
-* [9. Übermäßige Bandbreitennutzung](#9-excessive-bandwidth-use)
+* [9. Übermäßige Bandbreitennutzung](#9-excessive-service-use)
 
 * [10. Werbung auf GitHub](#10-advertising-on-github)
 
@@ -176,7 +176,7 @@ Der Missbrauch personenbezogener Daten ist verboten.
 
 Natürliche Personen, juristische Personen oder Dienste, die Daten aus dem Dienst erfassen, müssen sich an die [GitHub-Datenschutzerklärung](/de/site-policy/privacy-policies/github-general-privacy-statement) halten, insbesondere in Bezug auf die Erfassung personenbezogener Daten. Wenn Sie personenbezogene Daten aus dem Dienst erfassen, erklären Sie sich damit einverstanden, dass Sie diese personenbezogenen Daten nur für den Zweck verwenden, für den der betreffende Benutzer sie freigegeben hat. Sie verpflichten sich, alle personenbezogenen Daten, die Sie aus dem Dienst erfasst haben, angemessen zu schützen und unverzüglich auf Beschwerden, Entfernungsanträge und Kontaktverbotsanfragen von uns oder von anderen Benutzern zu reagieren.
 
-[9. Übermäßige Bandbreitennutzung](#9-excessive-bandwidth-use)
+[9. Übermäßige Bandbreitennutzung](#9-excessive-service-use)
 ----------
 
 Die Bandbreitenbeschränkungen des Dienstes variieren je nach den von Ihnen verwendeten Funktionen. Wenn wir feststellen, dass Ihre Bandbreitennutzung im Vergleich zu anderen Benutzern ähnlicher Funktionen erheblich übermäßig ist, behalten wir uns das Recht vor, Ihr Konto zu sperren, Ihr Datei-Hosting zu drosseln oder Ihre Aktivitäten anderweitig einzuschränken, bis Sie Ihre Bandbreitennutzung reduzieren können. Wir behalten uns außerdem das Recht vor, Repositories nach Vorankündigung zu löschen, wenn wir feststellen, dass sie unsere Infrastruktur übermäßig belasten. Eine Anleitung zur akzeptablen Verwendung von Objektspeicher in Repositorys finden Sie unter [Informationen zu großen Dateien auf GitHub](/de/repositories/working-with-files/managing-large-files/about-large-files-on-github). Weitere Einzelheiten zu den Bandbreitenbeschränkungen bestimmter Funktionen finden Sie unter [Zusätzliche Produktbestimmungen von GitHub](/de/site-policy/github-terms/github-terms-for-additional-products-and-features).

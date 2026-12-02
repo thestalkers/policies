@@ -73,7 +73,7 @@ Neste artigo
 
 * [8. Privacidade](#8-privacy)
 
-* [9. Uso excessivo de largura de banda](#9-excessive-bandwidth-use)
+* [9. Uso excessivo de largura de banda](#9-excessive-service-use)
 
 * [10. Publicidade no GitHub](#10-advertising-on-github)
 
@@ -176,7 +176,7 @@ O uso indevido de informações pessoais é proibido.
 
 Qualquer pessoa, entidade ou serviço que coleta dados do Serviço deve cumprir a [Política de Privacidade do GitHub](/pt/site-policy/privacy-policies/github-general-privacy-statement), especialmente no que diz respeito à coleta de informações pessoais. Se você coletar quaisquer informações pessoais do Serviço, você concorda que só usará essas informações pessoais para a finalidade para a qual o Usuário as autorizou. Você concorda que protegerá razoavelmente quaisquer informações pessoais que tenha coletado do Serviço e responderá prontamente a reclamações, solicitações de remoção e solicitações para "não entrar em contato" feitas por nós ou por outros usuários.
 
-[9. Uso excessivo de largura de banda](#9-excessive-bandwidth-use)
+[9. Uso excessivo de largura de banda](#9-excessive-service-use)
 ----------
 
 As limitações de largura de banda do Serviço variam de acordo com os recursos que você usa. Se determinarmos que seu uso de largura de banda é significativamente excessivo em relação a outros usuários de recursos semelhantes, nos reservamos o direito de suspender sua conta, limitar sua hospedagem de arquivos ou limitar sua atividade até que você possa reduzir seu consumo de largura de banda. Também nos reservamos o direito - após fornecer aviso prévio - de excluir repositórios que determinamos estar sobrecarregando indevidamente nossa infraestrutura. Para obter orientação sobre o uso aceitável do armazenamento de objetos em repositórios, confira [Sobre arquivos grandes no GitHub](/pt/repositories/working-with-files/managing-large-files/about-large-files-on-github). Para obter mais detalhes sobre as limitações de largura de banda de recursos específicos, consulte os [Termos Adicionais do Produto GitHub](/pt/site-policy/github-terms/github-terms-for-additional-products-and-features).
