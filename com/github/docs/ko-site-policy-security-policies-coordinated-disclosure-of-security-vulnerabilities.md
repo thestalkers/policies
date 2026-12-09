@@ -52,6 +52,8 @@ else if(q.addListener)q.addListener(apply);
 
 마크다운 복사
 
+마크다운 복사모든 LLM과 함께 사용[Markdown으로 보기 (새 탭에서 열기)다른 탭에서 페이지 열기](/api/article/body?pathname=/ko/site-policy/security-policies/coordinated-disclosure-of-security-vulnerabilities)[Copilot에게 질문하기 (새 탭에서 열기)Copilot Chat에서 직접 열기](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fko%2Fsite-policy%2Fsecurity-policies%2Fcoordinated-disclosure-of-security-vulnerabilities.md)
+
 당사는 모두에게 안전한 GitHub를 유지하고자 합니다. GitHub에서 보안 취약점을 발견한 경우, 이를 조정된 방식으로 공개해주시면 고맙겠습니다.
 
 [보상금 프로그램](#bounty-program)

@@ -52,6 +52,8 @@ Politique relative aux logos GitHub
 
 Copier Markdown
 
+Copier MarkdownÀ utiliser avec n’importe quel LLM[Afficher en tant que Markdown (s’ouvre dans un nouvel onglet)Ouvrir la page dans un autre onglet](/api/article/body?pathname=/fr/site-policy/other-site-policies/github-logo-policy)[Demander à Copilot (s’ouvre dans un nouvel onglet)Ouvrir directement dans Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Ffr%2Fsite-policy%2Fother-site-policies%2Fgithub-logo-policy.md)
+
 Vous pouvez, dans certains cas, ajouter des logos GitHub à votre site Web ou à une application tierce. Pour en savoir plus et recevoir des directives spécifiques sur l'utilisation des logos, consultez la [page Utilisation des logos de GitHub](https://github.com/logos).
 
 Vous pouvez également utiliser un Octocat comme avatar personnel ou sur votre site Web pour établir un lien avec votre compte GitHub, mais pas pour votre société ou un produit que vous concevez. GitHub possède une vaste collection d'Octocats dans l'[Octodex](https://octodex.github.com/). Pour en savoir plus sur l'utilisation des Octocats de l'Octodex, consultez la [FAQ de l'Octodex](https://octodex.github.com/faq/).

@@ -52,6 +52,8 @@ else if(q.addListener)q.addListener(apply);
 
 Копирование markdown
 
+Копирование markdownИспользуйте с любым LLM[Вид как Markdown (открывается в новой вкладке)Откройте страницу в другой вкладке](/api/article/body?pathname=/ru/site-policy/other-site-policies/github-deceased-user-policy)[Спросите Copilot (открывается в новой вкладке)Откройте напрямую в Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fru%2Fsite-policy%2Fother-site-policies%2Fgithub-deceased-user-policy.md)
+
 В случае смерти пользователя GitHub мы можем работать с уполномоченным лицом, чтобы определить, что произойдет с содержимым учетной записи.
 
 Если вы являетесь ближайшим родственником, [предварительно назначенным наследником](/ru/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/maintaining-ownership-continuity-of-your-personal-accounts-repositories) или другим уполномоченным лицом (например, коллегой или бизнес-партнером) умершего пользователя и хотите отправить запрос, связанный с учетной записью умершего пользователя, вы можете связаться с нами через [Портал поддержки GitHub](https://support.github.com/). Нажмите кнопку **Связаться с нами** на портале и укажите в сообщении следующие сведения:

@@ -52,6 +52,8 @@ GitHub 신상 털기 및 프라이버시 침해
 
 마크다운 복사
 
+마크다운 복사모든 LLM과 함께 사용[Markdown으로 보기 (새 탭에서 열기)다른 탭에서 페이지 열기](/api/article/body?pathname=/ko/site-policy/acceptable-use-policies/github-doxxing-and-invasion-of-privacy)[Copilot에게 질문하기 (새 탭에서 열기)Copilot Chat에서 직접 열기](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fko%2Fsite-policy%2Facceptable-use-policies%2Fgithub-doxxing-and-invasion-of-privacy.md)
+
 타인의 개인 정보를 게시하지 마십시오. 여기에는
 
 * 개인 비공개 이메일 주소

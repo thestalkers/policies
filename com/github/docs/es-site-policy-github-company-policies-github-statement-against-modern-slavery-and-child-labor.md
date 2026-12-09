@@ -54,6 +54,8 @@ Declaración de GitHub contra la esclavitud moderna y el trabajo infantil
 
 Copiar Markdown
 
+Copiar MarkdownUse con cualquier LLM[Visualizar como Markdown (se abre en la pestaña nueva)Abrir página en otra pestaña](/api/article/body?pathname=/es/site-policy/github-company-policies/github-statement-against-modern-slavery-and-child-labor)[Pregunta a Copilot (se abre en la pestaña nueva)Abrir directamente en Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fes%2Fsite-policy%2Fgithub-company-policies%2Fgithub-statement-against-modern-slavery-and-child-labor.md)
+
 En este artículo
 ----------
 

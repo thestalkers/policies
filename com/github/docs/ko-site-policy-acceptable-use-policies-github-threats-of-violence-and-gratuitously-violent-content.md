@@ -52,6 +52,8 @@ GitHub 폭력의 위협 및 불필요하게 폭력적인 콘텐츠
 
 마크다운 복사
 
+마크다운 복사모든 LLM과 함께 사용[Markdown으로 보기 (새 탭에서 열기)다른 탭에서 페이지 열기](/api/article/body?pathname=/ko/site-policy/acceptable-use-policies/github-threats-of-violence-and-gratuitously-violent-content)[Copilot에게 질문하기 (새 탭에서 열기)Copilot Chat에서 직접 열기](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fko%2Fsite-policy%2Facceptable-use-policies%2Fgithub-threats-of-violence-and-gratuitously-violent-content.md)
+
 폭력 행위를 조직, 조장, 장려, 위협 또는 선동하는 데 GitHub를 사용해서는 안 됩니다. 인간 또는 동물을 상대로 한 폭력 또는 신체적 위해를 묘사하거나 미화하는 콘텐츠를 게시해서는 안 됩니다. 여기에는
 
 * 다른 개인이나 집단에 대한 폭행, 위해, 성폭력 또는 살해 위협

@@ -52,6 +52,8 @@ else if(q.addListener)q.addListener(apply);
 
 Копирование markdown
 
+Копирование markdownИспользуйте с любым LLM[Вид как Markdown (открывается в новой вкладке)Откройте страницу в другой вкладке](/api/article/body?pathname=/ru/site-policy/other-site-policies/github-logo-policy)[Спросите Copilot (открывается в новой вкладке)Откройте напрямую в Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fru%2Fsite-policy%2Fother-site-policies%2Fgithub-logo-policy.md)
+
 Вы можете добавить GitHub логотипы на ваш веб-сайт или стороннее приложение в некоторых сценариях. Для получения дополнительной информации и конкретных рекомендаций по использованию логотипа см. Страницу логотипов и использования [GitHub](https://github.com/logos).
 
 Вы также можете использовать осьминога в качестве своего личного аватара или на своем веб-сайте для ссылки на вашу GitHub учетную запись, но не для вашей компании или продукта, который вы создаете. GitHub имеет обширную коллекцию кошконогов в [Octodex](https://octodex.github.com/). Для получения дополнительной информации об использовании осьминогов из Octodex см. [Часто задаваемые вопросы по Octodex](https://octodex.github.com/faq/).

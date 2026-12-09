@@ -52,6 +52,8 @@ GitHub Misinformation and Disinformation
 
 Copy markdown
 
+Copy markdownUse with any LLM[View as Markdown (opens in new tab)Open page in another tab](/api/article/body?pathname=/en/site-policy/acceptable-use-policies/github-misinformation-and-disinformation)[Ask Copilot (opens in new tab)Open directly in Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fen%2Fsite-policy%2Facceptable-use-policies%2Fgithub-misinformation-and-disinformation.md)
+
 You may not post content that presents a distorted view of reality, whether it is inaccurate or false (misinformation) or is intentionally deceptive (disinformation), where such content is likely to result in harm to the public or to interfere with fair and equal opportunities for all to take part in a free and open society. This may include:
 
 * Inaccurate or scientifically unsupported medical claims that endanger public health or safety

@@ -52,6 +52,8 @@ GitHub のわいせつなコンテンツ
 
 Markdownをコピー
 
+Markdownをコピー任意の LLM で使用する[マークダウンとして表示 (新しいタブで開きます)別のタブでページを開く](/api/article/body?pathname=/ja/site-policy/acceptable-use-policies/github-sexually-obscene-content)[Copilotに問い合わせる (新しいタブで開きます)Copilot Chatで直接開く](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fja%2Fsite-policy%2Facceptable-use-policies%2Fgithub-sexually-obscene-content.md)
+
 当社は、[未成年者が関与する](/ja/site-policy/acceptable-use-policies/github-child-sexual-exploitation-or-abuse)場合を含め、他者の性的な搾取または虐待に関連するコンテンツを許容しません。 特に、当該コンテンツがプロファイルまたは他のソーシャル コンテンツに配置されたことにより増幅される場合、性的または衝撃的反応を誘う以外にほとんどまたは全く目的を持たない、性をテーマとしたり連想させたりするコンテンツを許容しません。 これには、次のものが含まれます。
 
 * 性的コンテンツ

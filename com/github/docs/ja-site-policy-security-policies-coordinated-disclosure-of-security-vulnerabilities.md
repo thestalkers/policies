@@ -52,6 +52,8 @@ else if(q.addListener)q.addListener(apply);
 
 Markdownをコピー
 
+Markdownをコピー任意の LLM で使用する[マークダウンとして表示 (新しいタブで開きます)別のタブでページを開く](/api/article/body?pathname=/ja/site-policy/security-policies/coordinated-disclosure-of-security-vulnerabilities)[Copilotに問い合わせる (新しいタブで開きます)Copilot Chatで直接開く](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fja%2Fsite-policy%2Fsecurity-policies%2Fcoordinated-disclosure-of-security-vulnerabilities.md)
+
 私たちは、GitHub をすべての人にとって安全であるよう保ちたいと願っています。 GitHub でセキュリティ上の脆弱性を発見した場合は、協調的な方法で当社に開示するためのご協力をいただければ幸いです。
 
 [報奨金プログラム](#bounty-program)

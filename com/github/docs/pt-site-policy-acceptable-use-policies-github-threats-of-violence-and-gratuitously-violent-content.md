@@ -52,6 +52,8 @@ Ameaças do GitHub de violência e conteúdo violento gratuito
 
 Copiar Markdown
 
+Copiar MarkdownPode ser usado com qualquer LLM[Exibir como Markdown (abre na nova guia)Abrir página em outra guia](/api/article/body?pathname=/pt/site-policy/acceptable-use-policies/github-threats-of-violence-and-gratuitously-violent-content)[Pergunte ao Copilot (abre na nova guia)Abra diretamente no Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fpt%2Fsite-policy%2Facceptable-use-policies%2Fgithub-threats-of-violence-and-gratuitously-violent-content.md)
+
 Você não pode usar o GitHub para organizar, promover, encorajar, ameaçar ou incitar atos de violência. Você não pode postar conteúdo que descreva ou glorifique violência ou dano físico contra seres humanos ou animais. Isso inclui:
 
 * Ameaçar outro indivíduo ou grupo com abuso, dano, violência sexual ou morte

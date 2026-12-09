@@ -52,6 +52,8 @@ GitHub の誤報と偽情報
 
 Markdownをコピー
 
+Markdownをコピー任意の LLM で使用する[マークダウンとして表示 (新しいタブで開きます)別のタブでページを開く](/api/article/body?pathname=/ja/site-policy/acceptable-use-policies/github-misinformation-and-disinformation)[Copilotに問い合わせる (新しいタブで開きます)Copilot Chatで直接開く](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fja%2Fsite-policy%2Facceptable-use-policies%2Fgithub-misinformation-and-disinformation.md)
+
 不正確であるか虚偽 (誤報) であるか、故意に欺瞞的 (偽情報) であるかにかかわらず、現実の歪曲された見方を提示するコンテンツを投稿してはなりません。そのようなコンテンツは、一般に害を及ぼすか、自由で開かれた社会に参加するすべての人の公平で平等な機会を妨げる可能性があります。 これには以下が含まれます。
 
 * 公衆の健康または安全を危険にさらす不正確または科学的に裏付けのない医学的主張

@@ -52,6 +52,8 @@ else if(q.addListener)q.addListener(apply);
 
 Копирование markdown
 
+Копирование markdownИспользуйте с любым LLM[Вид как Markdown (открывается в новой вкладке)Откройте страницу в другой вкладке](/api/article/body?pathname=/ru/site-policy/acceptable-use-policies/github-impersonation)[Спросите Copilot (открывается в новой вкладке)Откройте напрямую в Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fru%2Fsite-policy%2Facceptable-use-policies%2Fgithub-impersonation.md)
+
 Вы не имеете права ложным образом представлять свою личность или вашу связь с другим лицом или организацией. Это включает в себя любое из следующих действий, которое вводит в заблуждение или обманывает других:
 
 * Копирование аватара другого пользователя или другой личной информации профиля

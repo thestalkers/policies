@@ -52,6 +52,8 @@ GitHub 上的错误信息和虚假信息
 
 复制 markdown
 
+复制 markdown与任何 LLM 一起使用[以 Markdown 格式查看 （在新选项卡中打开）在另一个选项卡中打开页面](/api/article/body?pathname=/zh/site-policy/acceptable-use-policies/github-misinformation-and-disinformation)[询问 Copilot （在新选项卡中打开）直接在Copilot 对话助手中打开](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fzh%2Fsite-policy%2Facceptable-use-policies%2Fgithub-misinformation-and-disinformation.md)
+
 您不得发布歪曲事实的内容，包括不准确或不实内容（错误信息）或故意造成假象的内容（虚假信息），导致可能危害公共利益或妨碍所有人获得享受自由和开放社会的公平和平等机会。 这可能包括：
 
 * 危害公共健康或安全的不准确或无科学依据的医疗宣传

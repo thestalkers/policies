@@ -54,6 +54,8 @@ DMCA 게시 중단 통지 제출 가이드
 
 마크다운 복사
 
+마크다운 복사모든 LLM과 함께 사용[Markdown으로 보기 (새 탭에서 열기)다른 탭에서 페이지 열기](/api/article/body?pathname=/ko/site-policy/content-removal-policies/guide-to-submitting-a-dmca-takedown-notice)[Copilot에게 질문하기 (새 탭에서 열기)Copilot Chat에서 직접 열기](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fko%2Fsite-policy%2Fcontent-removal-policies%2Fguide-to-submitting-a-dmca-takedown-notice.md)
+
 이 기사에서
 ----------
 

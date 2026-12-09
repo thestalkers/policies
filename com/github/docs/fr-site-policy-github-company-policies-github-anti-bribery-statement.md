@@ -54,6 +54,8 @@ Déclaration anti-corruption GitHub
 
 Copier Markdown
 
+Copier MarkdownÀ utiliser avec n’importe quel LLM[Afficher en tant que Markdown (s’ouvre dans un nouvel onglet)Ouvrir la page dans un autre onglet](/api/article/body?pathname=/fr/site-policy/github-company-policies/github-anti-bribery-statement)[Demander à Copilot (s’ouvre dans un nouvel onglet)Ouvrir directement dans Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Ffr%2Fsite-policy%2Fgithub-company-policies%2Fgithub-anti-bribery-statement.md)
+
 Dans cet article
 ----------
 

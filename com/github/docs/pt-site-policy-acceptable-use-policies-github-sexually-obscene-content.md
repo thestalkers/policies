@@ -52,6 +52,8 @@ Conteúdo sexualmente obsceno do GitHub
 
 Copiar Markdown
 
+Copiar MarkdownPode ser usado com qualquer LLM[Exibir como Markdown (abre na nova guia)Abrir página em outra guia](/api/article/body?pathname=/pt/site-policy/acceptable-use-policies/github-sexually-obscene-content)[Pergunte ao Copilot (abre na nova guia)Abra diretamente no Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fpt%2Fsite-policy%2Facceptable-use-policies%2Fgithub-sexually-obscene-content.md)
+
 Não toleramos conteúdo associado à exploração sexual ou abuso de outro indivíduo, inclusive quando [se trata de menores](/pt/site-policy/acceptable-use-policies/github-child-sexual-exploitation-or-abuse). Não permitimos conteúdo com temas sexuais ou sugestivos que sirvam pouco ou nenhum propósito além de solicitar uma resposta erótica ou chocante, principalmente quando esse conteúdo é amplificado por sua colocação em perfis ou outros contextos sociais. Isso inclui:
 
 * Conteúdo pornográfico

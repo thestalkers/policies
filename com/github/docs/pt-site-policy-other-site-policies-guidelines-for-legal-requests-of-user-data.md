@@ -54,6 +54,8 @@ Diretrizes para Solicitações Legais de Dados do Usuário
 
 Copiar Markdown
 
+Copiar MarkdownPode ser usado com qualquer LLM[Exibir como Markdown (abre na nova guia)Abrir página em outra guia](/api/article/body?pathname=/pt/site-policy/other-site-policies/guidelines-for-legal-requests-of-user-data)[Pergunte ao Copilot (abre na nova guia)Abra diretamente no Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fpt%2Fsite-policy%2Fother-site-policies%2Fguidelines-for-legal-requests-of-user-data.md)
+
 Neste artigo
 ----------
 

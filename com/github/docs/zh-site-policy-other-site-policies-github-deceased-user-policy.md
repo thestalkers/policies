@@ -52,6 +52,8 @@ GitHub 已故用户政策
 
 复制 markdown
 
+复制 markdown与任何 LLM 一起使用[以 Markdown 格式查看 （在新选项卡中打开）在另一个选项卡中打开页面](/api/article/body?pathname=/zh/site-policy/other-site-policies/github-deceased-user-policy)[询问 Copilot （在新选项卡中打开）直接在Copilot 对话助手中打开](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fzh%2Fsite-policy%2Fother-site-policies%2Fgithub-deceased-user-policy.md)
+
 如果 GitHub 用户亡故，我们可以与授权的个人合作确定如何处理相关帐户的内容。
 
 如果您是已故用户的近亲、[预先指定的继承人](/zh/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/maintaining-ownership-continuity-of-your-personal-accounts-repositories)或其他授权个人（可能包括合作者或业务合作伙伴），并想提出关于其帐户的申请，可以通过 [GitHub 支持门户](https://support.github.com/)联系我们。 在门户中，单击“联系我们\*\*\*\*”，并在申请中提供以下信息：

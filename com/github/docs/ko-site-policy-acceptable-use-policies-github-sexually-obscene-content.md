@@ -52,6 +52,8 @@ GitHub 외설적 콘텐츠
 
 마크다운 복사
 
+마크다운 복사모든 LLM과 함께 사용[Markdown으로 보기 (새 탭에서 열기)다른 탭에서 페이지 열기](/api/article/body?pathname=/ko/site-policy/acceptable-use-policies/github-sexually-obscene-content)[Copilot에게 질문하기 (새 탭에서 열기)Copilot Chat에서 직접 열기](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fko%2Fsite-policy%2Facceptable-use-policies%2Fgithub-sexually-obscene-content.md)
+
 GitHub는 [미성년자가 관련된 경우](/ko/site-policy/acceptable-use-policies/github-child-sexual-exploitation-or-abuse)를 포함하여 다른 개인에 대한 성 착취 또는 학대와 관련된 콘텐츠를 용인하지 않습니다. GitHub는 성욕을 자극하거나 충격적인 반응을 부추기는 것 외에는 목적이 없거나 거의 없는 성적 주제를 다루거나 성적으로 도발적인 콘텐츠를 허용하지 않으며, 특히 이 콘텐츠가 프로필 또는 기타 소셜 컨텍스트에 배치되어 증폭되는 경우를 허용하지 않습니다. 여기에는
 
 * 포르노 콘텐츠

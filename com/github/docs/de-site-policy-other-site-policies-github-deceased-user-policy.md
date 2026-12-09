@@ -52,6 +52,8 @@ GitHub-Richtlinie für verstorbene Benutzer
 
 Markdown kopieren
 
+Markdown kopierenVerwendung mit jedem LLM[Als Markdown anzeigen (wird auf der neuen Registerkarte geöffnet)Seite in einer anderen Registerkarte öffnen](/api/article/body?pathname=/de/site-policy/other-site-policies/github-deceased-user-policy)[Fragen Sie Copilot (wird auf der neuen Registerkarte geöffnet)Direkt in Copilot Chat öffnen](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fde%2Fsite-policy%2Fother-site-policies%2Fgithub-deceased-user-policy.md)
+
 Falls ein GitHub-Benutzer stirbt, können wir mit einer autorisierten Person zusammenarbeiten, um festzustellen, was mit dem Inhalt des Kontos passiert.
 
 Wenn Sie Angehöriger, ein [vorab bestimmter Nachfolger](/de/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/maintaining-ownership-continuity-of-your-personal-accounts-repositories) oder eine andere autorisierte Person (einschließlich eines Mitarbeiters oder Geschäftspartners) eines verstorbenen Benutzers sind, der bzw. die eine Anfrage bezüglich des Kontos der verstorbenen Person stellen möchte, können Sie sich über das [GitHub-Support-Portal](https://support.github.com/) an uns wenden. Klicken Sie im Portal auf **Kontaktieren Sie uns**, und geben Sie die folgenden Informationen in Ihrer Nachricht an:

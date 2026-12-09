@@ -52,6 +52,8 @@ else if(q.addListener)q.addListener(apply);
 
 Копирование markdown
 
+Копирование markdownИспользуйте с любым LLM[Вид как Markdown (открывается в новой вкладке)Откройте страницу в другой вкладке](/api/article/body?pathname=/ru/site-policy/acceptable-use-policies/github-threats-of-violence-and-gratuitously-violent-content)[Спросите Copilot (открывается в новой вкладке)Откройте напрямую в Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fru%2Fsite-policy%2Facceptable-use-policies%2Fgithub-threats-of-violence-and-gratuitously-violent-content.md)
+
 Вы не можете использовать GitHub для организации, продвижения, поощрения, угроз или подстрекательства к актам насилия. Вы не можете публиковать содержимое, которое изображает или прославляет насилие или физический вред людям или животным. Сюда входит следующее:
 
 * Угрозы другому лицу или группе жестоким обращением, причинением вреда, сексуальным насилием или смертью

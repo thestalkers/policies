@@ -52,6 +52,8 @@ else if(q.addListener)q.addListener(apply);
 
 Копирование markdown
 
+Копирование markdownИспользуйте с любым LLM[Вид как Markdown (открывается в новой вкладке)Откройте страницу в другой вкладке](/api/article/body?pathname=/ru/site-policy/github-company-policies/github-gpl-cooperation-commitment)[Спросите Copilot (открывается в новой вкладке)Откройте напрямую в Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fru%2Fsite-policy%2Fgithub-company-policies%2Fgithub-gpl-cooperation-commitment.md)
+
 Это обязательство относится к вкладу GitHub в Git, ядро Linux и другие программы под защищенными лицензиями (прокрутите до конца определения).
 
 Наше заявление сделано на базе [шаблона для компаний](https://github.com/gplcc/gplcc/blob/master/Company/GPL%20Cooperation%20Commitment-Company-Template.md). См. [Сайт обязательств по сотрудничеству GPL](https://gplcc.github.io/gplcc/), чтобы узнать, как другие компании, отдельные лица и проекты могут принять это обязательство.

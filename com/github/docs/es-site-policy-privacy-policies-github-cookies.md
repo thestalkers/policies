@@ -52,6 +52,8 @@ Cookies de GitHub
 
 Copiar Markdown
 
+Copiar MarkdownUse con cualquier LLM[Visualizar como Markdown (se abre en la pestaña nueva)Abrir página en otra pestaña](/api/article/body?pathname=/es/site-policy/privacy-policies/github-cookies)[Pregunta a Copilot (se abre en la pestaña nueva)Abrir directamente en Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fes%2Fsite-policy%2Fprivacy-policies%2Fgithub-cookies.md)
+
 [Cookies](#cookies)
 ==========
 

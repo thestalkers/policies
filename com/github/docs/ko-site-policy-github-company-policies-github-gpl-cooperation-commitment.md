@@ -52,6 +52,8 @@ GitHub GPL 협력 약정
 
 마크다운 복사
 
+마크다운 복사모든 LLM과 함께 사용[Markdown으로 보기 (새 탭에서 열기)다른 탭에서 페이지 열기](/api/article/body?pathname=/ko/site-policy/github-company-policies/github-gpl-cooperation-commitment)[Copilot에게 질문하기 (새 탭에서 열기)Copilot Chat에서 직접 열기](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fko%2Fsite-policy%2Fgithub-company-policies%2Fgithub-gpl-cooperation-commitment.md)
+
 이 약정은 Git, Linux 커널 및 그 외 적용 라이선스에 따른 프로그램에 대한 GitHub 기여와 관련이 있습니다(정의를 보려면 끝까지 스크롤할 것).
 
 당사는 회사를 위한 [템플릿](https://github.com/gplcc/gplcc/blob/master/Company/GPL%20Cooperation%20Commitment-Company-Template.md)을 기반으로 방침을 마련했습니다. 다른 회사, 개인 및 프로젝트가 이 약정을 채택하는 방법에 대해서는 [GPL 협력 약정 사이트](https://gplcc.github.io/gplcc/)를 참조하세요.

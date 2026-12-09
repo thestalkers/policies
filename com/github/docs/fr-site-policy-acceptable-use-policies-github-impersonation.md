@@ -52,6 +52,8 @@ Usurpation d'identité GitHub
 
 Copier Markdown
 
+Copier MarkdownÀ utiliser avec n’importe quel LLM[Afficher en tant que Markdown (s’ouvre dans un nouvel onglet)Ouvrir la page dans un autre onglet](/api/article/body?pathname=/fr/site-policy/acceptable-use-policies/github-impersonation)[Demander à Copilot (s’ouvre dans un nouvel onglet)Ouvrir directement dans Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Ffr%2Fsite-policy%2Facceptable-use-policies%2Fgithub-impersonation.md)
+
 Vous ne pouvez pas déformer votre identité ou votre association avec une autre personne ou organisation. Cela comprend faire l'une des choses suivantes d'une manière qui induit en erreur ou trompe les autres :
 
 * Copier l'avatar d'un autre utilisateur ou d'autres informations de profil personnel

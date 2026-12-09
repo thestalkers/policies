@@ -52,6 +52,8 @@ GitHub мешает работе других пользователей
 
 Копирование markdown
 
+Копирование markdownИспользуйте с любым LLM[Вид как Markdown (открывается в новой вкладке)Откройте страницу в другой вкладке](/api/article/body?pathname=/ru/site-policy/acceptable-use-policies/github-disrupting-the-experience-of-other-users)[Спросите Copilot (открывается в новой вкладке)Откройте напрямую в Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fru%2Fsite-policy%2Facceptable-use-policies%2Fgithub-disrupting-the-experience-of-other-users.md)
+
 Быть частью сообщества означает осознавать, как ваше поведение влияет на других, и участвовать в осмысленном и продуктивном взаимодействии с людьми и платформой, на которую они полагаются.
 
 Мы не допускаем поведения, которое существенно или постоянно мешает работе других пользователей. Сюда входит следующее:

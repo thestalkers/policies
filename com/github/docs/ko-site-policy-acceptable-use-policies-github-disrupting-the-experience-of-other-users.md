@@ -52,6 +52,8 @@ else if(q.addListener)q.addListener(apply);
 
 마크다운 복사
 
+마크다운 복사모든 LLM과 함께 사용[Markdown으로 보기 (새 탭에서 열기)다른 탭에서 페이지 열기](/api/article/body?pathname=/ko/site-policy/acceptable-use-policies/github-disrupting-the-experience-of-other-users)[Copilot에게 질문하기 (새 탭에서 열기)Copilot Chat에서 직접 열기](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fko%2Fsite-policy%2Facceptable-use-policies%2Fgithub-disrupting-the-experience-of-other-users.md)
+
 커뮤니티의 일원이 된다는 것은 귀하의 행동이 다른 사람들에게 어떻게 영향을 미치는지 인식하고 사람들은 물론, 그들이 의존하는 플랫폼과 의미 있고 생산적인 상호 작용에 참여하는 것을 포함합니다.
 
 우리는 다른 사용자의 경험을 유의미하게 또는 지속적으로 방해하는 행동을 허용하지 않습니다. 여기에는

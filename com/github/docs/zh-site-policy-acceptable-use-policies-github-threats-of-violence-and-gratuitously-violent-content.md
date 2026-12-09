@@ -52,6 +52,8 @@ GitHub 上的暴力威胁和无端暴力内容
 
 复制 markdown
 
+复制 markdown与任何 LLM 一起使用[以 Markdown 格式查看 （在新选项卡中打开）在另一个选项卡中打开页面](/api/article/body?pathname=/zh/site-policy/acceptable-use-policies/github-threats-of-violence-and-gratuitously-violent-content)[询问 Copilot （在新选项卡中打开）直接在Copilot 对话助手中打开](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fzh%2Fsite-policy%2Facceptable-use-policies%2Fgithub-threats-of-violence-and-gratuitously-violent-content.md)
+
 您不得使用 GitHub 组织、宣传、鼓励、威胁使用或煽动暴力行为。 您不得发布描绘或美化针对人类或动物的暴力或身体伤害的内容。 其中包括：
 
 * 以虐待、伤害、性暴力或死亡来威胁其他个人或团体

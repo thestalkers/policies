@@ -52,6 +52,8 @@ GitHub 잘못된 정보 및 허위 정보 방침
 
 마크다운 복사
 
+마크다운 복사모든 LLM과 함께 사용[Markdown으로 보기 (새 탭에서 열기)다른 탭에서 페이지 열기](/api/article/body?pathname=/ko/site-policy/acceptable-use-policies/github-misinformation-and-disinformation)[Copilot에게 질문하기 (새 탭에서 열기)Copilot Chat에서 직접 열기](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fko%2Fsite-policy%2Facceptable-use-policies%2Fgithub-misinformation-and-disinformation.md)
+
 귀하는 정확하지 않거나 거짓(잘못된 정보)이거나 기만적의 의도가 있는(허위 정보) 정보인지 여부에 관계없이 현실에 대한 왜곡된 견해를 나타내는 콘텐츠로서 일반 대중에게 피해를 입힐 가능성이 있거나 또는 누구나 자유롭고 열린 사회에 참여할 공정하고 평등한 기회를 저해할 가능성이 있는 콘텐츠를 게시할 수 없습니다. 여기에는 다음이 포함됩니다.
 
 * 공중 보건 또는 안전을 위협하는 주장으로서 부정확하거나 과학적 근거가 없는 의학적 주장

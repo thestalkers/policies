@@ -52,6 +52,8 @@ GitHub 따돌림 및 괴롭힘 방지 정책
 
 마크다운 복사
 
+마크다운 복사모든 LLM과 함께 사용[Markdown으로 보기 (새 탭에서 열기)다른 탭에서 페이지 열기](/api/article/body?pathname=/ko/site-policy/acceptable-use-policies/github-bullying-and-harassment)[Copilot에게 질문하기 (새 탭에서 열기)Copilot Chat에서 직접 열기](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fko%2Fsite-policy%2Facceptable-use-policies%2Fgithub-bullying-and-harassment.md)
+
 GitHub는 직접적이든 아니면 금지된 행위에 타인이 가담하도록 독려하든 간에 어떠한 유형의 괴롭힘, 따돌림 또는 학대도 용납하지 않습니다. 여기에는
 
 * 개인을 표적으로 한 공격

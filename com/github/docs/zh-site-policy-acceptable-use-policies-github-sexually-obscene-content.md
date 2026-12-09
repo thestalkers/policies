@@ -52,6 +52,8 @@ GitHub 上的性淫秽内容
 
 复制 markdown
 
+复制 markdown与任何 LLM 一起使用[以 Markdown 格式查看 （在新选项卡中打开）在另一个选项卡中打开页面](/api/article/body?pathname=/zh/site-policy/acceptable-use-policies/github-sexually-obscene-content)[询问 Copilot （在新选项卡中打开）直接在Copilot 对话助手中打开](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fzh%2Fsite-policy%2Facceptable-use-policies%2Fgithub-sexually-obscene-content.md)
+
 我们绝不容忍任何涉及性剥削或虐待他人的内容，包括涉及[未成年人](/zh/site-policy/acceptable-use-policies/github-child-sexual-exploitation-or-abuse)的内容。 如果以性为主题的内容或性暗示的内容，其目的只是引起性反应或使人震惊，则不被允许，尤其是在通过将此类内容放置在个人资料或其他社交环境中而扩大影响的情况下。 其中包括：
 
 * 色情内容

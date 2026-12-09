@@ -52,6 +52,8 @@ GitHub での他のユーザー エクスペリエンスの妨害
 
 Markdownをコピー
 
+Markdownをコピー任意の LLM で使用する[マークダウンとして表示 (新しいタブで開きます)別のタブでページを開く](/api/article/body?pathname=/ja/site-policy/acceptable-use-policies/github-disrupting-the-experience-of-other-users)[Copilotに問い合わせる (新しいタブで開きます)Copilot Chatで直接開く](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fja%2Fsite-policy%2Facceptable-use-policies%2Fgithub-disrupting-the-experience-of-other-users.md)
+
 コミュニティの一員であることには、お客様の行為が他者に与える影響を認識し、他者やその依存するプラットフォームで有意義で生産的なやり取りを行うことが含まれます。
 
 当社は、他のユーザーのエクスペリエンスを大幅にまたは継続的に妨害する行動を許容しません。 これには、次のものが含まれます。

@@ -54,6 +54,8 @@ Aviso de Privacidade de Dados Global do GitHub para Candidatos
 
 Copiar Markdown
 
+Copiar MarkdownPode ser usado com qualquer LLM[Exibir como Markdown (abre na nova guia)Abrir página em outra guia](/api/article/body?pathname=/pt/site-policy/privacy-policies/github-candidate-privacy-policy)[Pergunte ao Copilot (abre na nova guia)Abra diretamente no Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fpt%2Fsite-policy%2Fprivacy-policies%2Fgithub-candidate-privacy-policy.md)
+
 Neste artigo
 ----------
 

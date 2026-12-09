@@ -52,6 +52,8 @@ GitHub 가장 행위 금지 방침
 
 마크다운 복사
 
+마크다운 복사모든 LLM과 함께 사용[Markdown으로 보기 (새 탭에서 열기)다른 탭에서 페이지 열기](/api/article/body?pathname=/ko/site-policy/acceptable-use-policies/github-impersonation)[Copilot에게 질문하기 (새 탭에서 열기)Copilot Chat에서 직접 열기](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fko%2Fsite-policy%2Facceptable-use-policies%2Fgithub-impersonation.md)
+
 귀하는 귀하의 신원이나 다른 사람 또는 조직과의 관계를 허위로 진술해서는 안 됩니다. 여기에는 타인을 오도하거나 기만하는 방식으로 다음 중 한 가지를 수행하는 행위가 포함됩니다.
 
 * 다른 사용자의 아바타 또는 그 외 개인 프로필 정보를 복사하는 행위

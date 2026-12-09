@@ -52,6 +52,8 @@ GitHub 혐오 발언 및 차별 금지 방침
 
 마크다운 복사
 
+마크다운 복사모든 LLM과 함께 사용[Markdown으로 보기 (새 탭에서 열기)다른 탭에서 페이지 열기](/api/article/body?pathname=/ko/site-policy/acceptable-use-policies/github-hate-speech-and-discrimination)[Copilot에게 질문하기 (새 탭에서 열기)Copilot Chat에서 직접 열기](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fko%2Fsite-policy%2Facceptable-use-policies%2Fgithub-hate-speech-and-discrimination.md)
+
 GitHub는 연령, 체구, 능력, 민족성, 젠더 정체성 및 표현, 경력(경험 수준), 국적, 외모, 인종, 종교, 성 정체성 또는 성적 지향 등 정체성을 근거로 하여 개인 또는 집단을 공격하거나 그들을 대상으로 증오심을 조장하는 발언을 용납하지 않습니다. 여기에는
 
 * 상기의 신념이나 특성을 근거로 하여 개인 또는 집단을 조롱하거나 공격하거나 배제하는 행위

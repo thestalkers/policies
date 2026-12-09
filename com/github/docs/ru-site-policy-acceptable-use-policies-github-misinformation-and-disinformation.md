@@ -52,6 +52,8 @@ else if(q.addListener)q.addListener(apply);
 
 Копирование markdown
 
+Копирование markdownИспользуйте с любым LLM[Вид как Markdown (открывается в новой вкладке)Откройте страницу в другой вкладке](/api/article/body?pathname=/ru/site-policy/acceptable-use-policies/github-misinformation-and-disinformation)[Спросите Copilot (открывается в новой вкладке)Откройте напрямую в Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fru%2Fsite-policy%2Facceptable-use-policies%2Fgithub-misinformation-and-disinformation.md)
+
 Вы не можете публиковать содержимое, которое представляет искаженное представление о реальности: неточное или ложное (неправильная информация) или преднамеренно вводящее в заблуждение (дезинформация), если такое содержимое может нанести вред обществу или помешать честным и равным возможностям в свободном и открытом обществе. Это может включать следующее:
 
 * Неточные или научно не обоснованные медицинские заявления, что угрожает здоровью или безопасности общества

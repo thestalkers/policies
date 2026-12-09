@@ -52,6 +52,8 @@ GitHub Discurso de odio y discriminación
 
 Copiar Markdown
 
+Copiar MarkdownUse con cualquier LLM[Visualizar como Markdown (se abre en la pestaña nueva)Abrir página en otra pestaña](/api/article/body?pathname=/es/site-policy/acceptable-use-policies/github-hate-speech-and-discrimination)[Pregunta a Copilot (se abre en la pestaña nueva)Abrir directamente en Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fes%2Fsite-policy%2Facceptable-use-policies%2Fgithub-hate-speech-and-discrimination.md)
+
 GitHub no tolera el discurso que ataca o promueve el odio hacia un individuo o grupo de personas en función de quiénes son, incluida la edad, el tamaño del cuerpo, la capacidad, el origen étnico, la identidad y expresión de género, el nivel de experiencia, la nacionalidad, la apariencia personal, la raza., religión, identidad sexual u orientación sexual. Esto incluye:
 
 * Burlarse, atacar o excluir a una persona o grupo en función de sus creencias o las características enumeradas anteriormente

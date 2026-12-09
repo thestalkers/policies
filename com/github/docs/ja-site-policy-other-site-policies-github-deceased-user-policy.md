@@ -52,6 +52,8 @@ GitHub の死亡ユーザー ポリシー
 
 Markdownをコピー
 
+Markdownをコピー任意の LLM で使用する[マークダウンとして表示 (新しいタブで開きます)別のタブでページを開く](/api/article/body?pathname=/ja/site-policy/other-site-policies/github-deceased-user-policy)[Copilotに問い合わせる (新しいタブで開きます)Copilot Chatで直接開く](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fja%2Fsite-policy%2Fother-site-policies%2Fgithub-deceased-user-policy.md)
+
 GitHub ユーザーが死亡した場合、当社は、権限を与えられた人と協力してそのアカウントのコンテンツをどうするかを判断します。
 
 死亡したユーザーの近親者、[事前指定された後継者](/ja/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/maintaining-ownership-continuity-of-your-personal-accounts-repositories)、または権限を与えられたその他の人 (コラボレーターやビジネス パートナーが含まれる可能性があります) が故人のアカウントに関する要求を行う場合は、[GitHub Support ポータル](https://support.github.com/)を通じて当社にご連絡ください。 ポータルで **[お問い合わせ]** をクリックし、メッセージに次の情報を入力してください。
